@@ -14,12 +14,14 @@ the US, China and Europe.
 
 ## In production
 
+As of 22 December 2026:
+
 | | |
 |---|---|
-| Editions published | **67** in a row, one per day since 13 September 2026 |
-| Quality gate | **64 / 64** editions published since it was introduced pass it; the 3 written before it fail it |
-| Company profiles | **113** distinct companies profiled, tracked by the derived memory |
-| Source diversity | **233** distinct domains cited |
+| Editions published | **101** in a row, one per day since 13 September 2026 |
+| Quality gate | **98 / 98** editions published since it was introduced pass it; the 3 written before it fail it |
+| Company profiles | **175** distinct companies profiled, tracked by the derived memory |
+| Source diversity | **345** distinct domains cited |
 
 These figures are recomputed from [`editions/`](editions) by `scripts/registry.py` and
 the test suite, which runs the gate on every archived edition.
@@ -81,7 +83,7 @@ for a switch to RSS collection if access is opened later.
 prompts/daily-brief.md    the agent's instructions for each run
 config/editorial.md       editorial line: sections, weights, scope, writing rules
 config/sources.yaml       57 sources with trust tiers
-config/delivery.md        recipient, schedule, failure behaviour
+config/delivery.md        schedule, delivery channels, failure behaviour
 scripts/check_edition.py  blocking quality gate
 scripts/registry.py       memory derived from past editions
 scripts/render_email.py   Markdown edition → email-safe HTML

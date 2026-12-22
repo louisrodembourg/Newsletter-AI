@@ -2,17 +2,16 @@
 
 ## Destinataires
 
-```
-to : louis68600@gmail.com, louis.rodembourg@ovhcloud.com
-```
+**Ce dépôt est public : aucune adresse email ne doit y figurer.** Les destinataires
+sont inscrits dans les instructions privées de la routine planifiée.
 
 Les deux adresses reçoivent la même édition, dans le champ `to` d'un unique
 envoi (pas deux emails séparés).
 
 ✅ **Adresse personnelle confirmée par Louis le 13/09/2026, adresse
 professionnelle ajoutée à sa demande le 15/09/2026.** La routine n'envoie
-jamais à une adresse absente de cette liste. Pour ajouter ou retirer un
-destinataire, modifier ce fichier — pas le prompt.
+jamais à une adresse absente de ses instructions. Pour ajouter ou retirer un
+destinataire, modifier les instructions de la routine — pas ce dépôt.
 
 ## Horaire
 

@@ -8,7 +8,7 @@ Notes d'exploitation de la routine quotidienne (déplacées depuis l'ancien READ
 config/
   editorial.md      Ligne éditoriale : rubriques, périmètre, règles de rédaction
   sources.yaml      49 sources de référence, notées par niveau de confiance
-  delivery.md       Destinataire, horaire, comportement en cas de panne
+  delivery.md       Diffusion, horaire, comportement en cas de panne
 prompts/
   daily-brief.md    Le prompt exécuté chaque matin par la routine
 templates/
@@ -96,8 +96,8 @@ exécutables.
 |---------------|---------|
 | les rubriques, leur poids, le ton | `config/editorial.md` |
 | les sources suivies | `config/sources.yaml` |
-| le destinataire ou l'heure d'envoi | `config/delivery.md` |
+| les destinataires ou l'heure d'envoi | la routine planifiée (hors dépôt, qui est public) |
 | la méthode de collecte ou de vérification | `prompts/daily-brief.md` |
 | l'apparence de l'email | `scripts/render_email.py` |
 
-Aucun de ces changements ne demande de toucher à la Routine planifiée.
+Seuls les destinataires et l'heure d'envoi demandent de toucher à la Routine planifiée.
